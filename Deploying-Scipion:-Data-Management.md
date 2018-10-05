@@ -31,4 +31,9 @@ In order to obtain access to West-Life project resources, you need to be a membe
 
 You need access to the OneData storage system. You can choose any OneData provider to your liking, here we demonstrate how to get access to the CNAF instance. Go to https://onezone.cloud.cnaf.infn.it/#/home/login. Choose logging in using West-Life (the small orange button with strange symbols resembling letters W and L). Create a storage space using CNAF documentation FIXME WHERE? You may also ask CNAF to provide some storage space for you, the procedure is described in CNAF documentation.
 
-In order to continue, we expect you to have access to a OneData world and you have a data provider there (``a green storage symbol on the map'' in OneData'').
+In order to continue, we expect you to have access to a OneData world and you have a data provider there (``a green storage symbol on the map'' in OneData).
+
+## Deploying Cloudified Scipion
+
+In this example, we use https://scipion.westlife.dyn.cerit-sc.cz/ as a portal to control deployment of Scipion instances. You may have been advised by your administrator where your portal lives, in that case, use that name instead of the CERIT-SC instance.
+
