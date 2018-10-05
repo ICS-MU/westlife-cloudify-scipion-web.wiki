@@ -61,3 +61,6 @@ So the full OneData URL will consist of the "Registered in Zone" followed with t
 
 **Note**: the path is case-sensitive.
 
+The last field in the form is "OneData access token". In OneData, click on Tokens on the left side. Either use existing token, or (better) create a new one with "Create a new access token". Copy the token (you can use the small clipboard icon) and paste it to the deployment form.
+
+Go for "Create" and wait a while until the system gets deployed.
