@@ -1,5 +1,9 @@
 # Data handling in Scipion
 
+In this section, we describe basic principles users need to understand in order to be able to use Scipion with OneData, and also give general recommendations on data handling.
+
+## General principles
+
 Data handling for Scipion is based on following principles:
 * primary storage for the data is a OneData folder,
 * when deploying a Scipion instance, the data is copied onto computation nodes,
@@ -8,6 +12,8 @@ Data handling for Scipion is based on following principles:
 * when un-deploying a Scipion instance, the data is finally copied back into OneData and the computation nodes are cleaned and released.
 
 When working with Scipion, it is customary that large input files need to be accessible from various folders. In order to prevent copying them unnecessarily, users use symbolic links to do so. Note that OneData does not support symbolic links at all (as in `Elvis didn't do no drugs'), making it an ideal storage place for such data. As symbolic links are an extremely useful mechanism with Scipion, symbolic links in the working folder are collected and stored in a special file in OneData so that they can be re-created when deploying the folder.
+
+## Important recommendations
 
 **Note:**
 * do not use " and/or newline characters in file names
