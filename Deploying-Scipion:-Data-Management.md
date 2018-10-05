@@ -20,3 +20,15 @@ When working with Scipion, it is customary that large input files need to be acc
 * folder called by default ".deployment_status_do_not_delete" contains lock files. Do not tamper with it unless you fully understand what you are doing. Your work may be overwritten when those files get damaged.
 * file .deployment_status_do_not_delete/lock contains information where the deployment has been made, when and with what parameters. The lock file may need to be manually deleted in case when the deployment is destroyed in a non-standard way. Make doubly sure that the deployment no longer exists before removing the lock forcibly.
 * the OneData folder is mounted on computation nodes using FUSE. After deployment, the data in the FUSE mount get regularly overwritten with the working copy, do not access it directly. The working copy must reside on a volume supporting symbolic links, and performance reasons play a significant role in this design decision, too.
+
+# How to get access to the resources
+
+## Prerequisities
+
+In order to obtain access to West-Life project resources, you need to be a member of the West-Life Virtual Organisation. To become one, go and register at https://perun.cesnet.cz/westlife/registrar/?vo=WeNMR&locale=en.
+
+## OneData
+
+You need access to the OneData storage system. You can choose any OneData provider to your liking, here we demonstrate how to get access to the CNAF instance. Go to https://onezone.cloud.cnaf.infn.it/#/home/login. Choose logging in using West-Life (the small orange button with strange symbols resembling letters W and L). Create a storage space using CNAF documentation FIXME WHERE? You may also ask CNAF to provide some storage space for you, the procedure is described in CNAF documentation.
+
+In order to continue, we expect you to have access to a OneData world and you have a data provider there (``a green storage symbol on the map'' in OneData'').
