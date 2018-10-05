@@ -31,7 +31,7 @@ In order to obtain access to West-Life project resources, you need to be a membe
 
 You need access to the OneData storage system. You can choose any OneData provider to your liking, here we demonstrate how to get access to the CNAF instance. Go to https://onezone.cloud.cnaf.infn.it/#/home/login. Choose logging in using West-Life (the small orange button with strange symbols resembling letters W and L). Create a storage space using CNAF documentation FIXME WHERE? You may also ask CNAF to provide some storage space for you, the procedure is described in CNAF documentation.
 
-In order to continue, we expect you to have access to a OneData world and you have a data provider there (``a green storage symbol on the map'' in OneData).
+In order to continue, we expect you to have access to a OneData world and you have a data provider there ("a green storage symbol on the map" in OneData).
 
 ## Deploying Cloudified Scipion
 
@@ -45,4 +45,9 @@ To create a new deployment, click +CREATE NEW. Choose a size of the deployment, 
 
 There are two more mandatory fields describing where the data repository in OneData resides, OneData URL and access token. Construction of those fields will be discussed in detail here.
 
-In order to construct the OneData URL, log into OneData, choose your provider and click ``Go to your data'' there. In the upper right corner, you find your name. Click on it and select ``About this provider''.
+In order to construct the OneData URL, log into OneData, choose your provider and click "Go to your data" there. In the upper right corner, you find your name. Click on it and select "About this provider". You shell find a screen like this:
+![about provider screen](images/about-provider-onedata.png)
+
+Note the "Registered in Zone" field. This is how your OneData URL starts. Copy it into the OneData URL field and close the "About this provider" window. The OneData URL is not completed yet. The address must be followed by the complete path to the folder you want to be deployed. This is how you construct it:
+
+![onedata path construction](images/onedata-path-construction.png)
