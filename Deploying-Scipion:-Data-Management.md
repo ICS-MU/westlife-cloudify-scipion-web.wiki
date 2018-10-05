@@ -35,5 +35,14 @@ In order to continue, we expect you to have access to a OneData world and you ha
 
 ## Deploying Cloudified Scipion
 
-In this example, we use https://scipion.westlife.dyn.cerit-sc.cz/ as a portal to control deployment of Scipion instances. You may have been advised by your administrator where your portal lives, in that case, use that name instead of the CERIT-SC instance.
+In this example, we use https://scipion.westlife.dyn.cerit-sc.cz/ as a portal to control deployment of Scipion instances. You may have been advised by your administrator where your portal lives, in that case, use that name instead of the CERIT-SC instance. You can log into the portal provided you are a member of the West-Life Virtual Organisation.
 
+### Creating a new deployment--basic configuration
+
+To create a new deployment, click +CREATE NEW. Choose a size of the deployment, project name to your liking, and project duration. Note that the project will get un-deployed when the time runs out.
+
+### Creating a new deployment--data management
+
+There are two more mandatory fields describing where the data repository in OneData resides, OneData URL and access token. Construction of those fields will be discussed in detail here.
+
+In order to construct the OneData URL, log into OneData, choose your provider and click ``Go to your data'' there. In the upper right corner, you find your name. Click on it and select ``About this provider''.
