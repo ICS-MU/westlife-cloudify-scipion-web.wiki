@@ -46,4 +46,4 @@ To create a new deployment, click +CREATE NEW. Choose a size of the deployment, 
 There are two more mandatory fields describing where the data repository in OneData resides, OneData URL and access token. Construction of those fields will be discussed in detail here.
 
 In order to construct the OneData URL, log into OneData, choose your provider and click ``Go to your data'' there. In the upper right corner, you find your name. Click on it and select ``About this provider''. You shell find a screen like this:
-![about provider screen](/images/about-provider-onedata.png)
+![about provider screen](images/about-provider-onedata.png)
