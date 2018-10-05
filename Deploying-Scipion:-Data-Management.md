@@ -51,3 +51,13 @@ In order to construct the OneData URL, log into OneData, choose your provider an
 Note the "Registered in Zone" field. This is how your OneData URL starts. Copy it into the OneData URL field and close the "About this provider" window. The OneData URL is not completed yet. The address must be followed by the complete path to the folder you want to be deployed. This is how you construct it:
 
 ![onedata path construction](images/onedata-path-construction.png)
+Click through your way to the folder you want to use as the basis for deployment.
+
+**Note:** you'd better create at least one file in the folder. OneData tends to drop empty folders unpredictably which would cause the deployment to fail.
+
+Now, suppose we want to deploy currently opened folder. Note the breadcrumbs in the upper left part of the screen, stating "Scipion-test > test2 > subtest2.1". This is the path in the repository.
+
+So the full OneData URL will consist of the "Registered in Zone" followed with the path to the folder we have just identified, its component divided with slash symbols. Like this: "https://onezone.cloud.cnaf.infn.it/Scipion-test/test2/subtest2.1/".
+
+**Note**: the path is case-sensitive.
+
